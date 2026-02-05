@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sprint 1</title>
+  </head>
+  <body>
+    <main class="main">
+      <section class="section">
+        <h1>Task 1</h1>
+        <div class="input_group">
+          <label class="label" for="city_input">City</label>
+          <input class="input" type="text" id="city_input" />
+          <button class="btn add_btn" id="add_city">Add city</button>
+          <ul class="city_list" id="city_list"></ul>
+        </div>
+        <div class="info_group">
+          <h2>Statistic</h2>
+          <p class="city_output">Total cities: <span id="city_count"></span></p>
+          <p class="city_output">
+            Total cities with short name:
+            <span id="short_city_name"></span>
+          </p>
+          <p class="city_output">
+            Cities :
+            <span id="short_city_list"></span>
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <h2 class="h1">Task 2</h2>
+        <div class="input_group">
+          <label class="label" for="number_input">Number</label>
+          <input class="input" type="number" id="number_input" />
+          <button class="btn add_btn" id="add_number">Add number</button>
+          <ul class="number_list" id="number_list"></ul>
+          <button class="btn add_btn" id="clear_number">Clear all</button>
+          <p class="number_msg" id="number_msg">...</p>
+        </div>
+        <div class="info_group">
+          <h2>Statistic</h2>
+          <p class="number_output">
+            Total numbers: <span id="number_count"></span>
+          </p>
+          <p class="number_output">Sum: <span id="number_sum"></span></p>
+          <p class="number_output">
+            Average: <span id="number_average"></span>
+          </p>
+          <p class="number_output">
+            Number positive array: <span id="number_positive_arr"></span>
+          </p>
+          <p class="number_output">
+            Number double array: <span id="number_double_arr"></span>
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <h2 class="h1">Task 3</h2>
+        <div class="input_group">
+          <button class="btn add_btn" id="add_random_number">Add number</button>
+          <button class="btn add_btn" id="clear_data">Clear all</button>
+        </div>
+        <div class="info_group">
+          <h2>Statistic</h2>
+          <p class="success" id="clock"></p>
+          <p class="success" id="screen_width"></p>
+          <p class="success" id="screen_height"></p>
+          <p class="number_output">Empty <span id="is_empty">Yes</span></p>
+          <p class="number_output">
+            Total numbers: <span id="random_number_count">0</span>
+          </p>
+          <p class="number_output">
+            Min numbers: <span id="min_number">0</span>
+          </p>
+          <p class="number_output">
+            Max numbers: <span id="max_number">0</span>
+          </p>
+          <p class="number_output">
+            Sum numbers: <span id="sum_number">0</span>
+          </p>
+        </div>
+      </section>
+      <script src="script.js"></script>
+    </main>
+  </body>
+</html>
